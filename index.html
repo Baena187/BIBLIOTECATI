@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="BibliotecaTI: catálogo acadêmico de livros e materiais de estudo de Tecnologia da Informação, com links para fontes oficiais.">
+  <meta name="theme-color" content="#292966">
+  <title>BibliotecaTI</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23ccccff'/%3E%3Cpath d='M7 8.5c3-1 6.500-.5 9 1.500 2.500-2 6-2.500 9-1.500v15c-3-1-6.500-.5-9 1.500-2.500-2-6-2.500-9-1.500z' fill='none' stroke='%23292966' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/componentes.css">
+</head>
+<body>
+  <a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-cabecalho">
+    <div class="container">
+      <a class="marca" href="#/">
+        <svg class="marca-icone" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+          <rect width="32" height="32" rx="7" fill="#ccccff"/>
+          <path d="M7 8.500c3-1 6.500-.5 9 1.500 2.500-2 6-2.500 9-1.500v15c-3-1-6.500-.5-9 1.500-2.500-2-6-2.500-9-1.500z" fill="none" stroke="#292966" stroke-width="2" stroke-linejoin="round"/>
+          <path d="M16 10v15" stroke="#292966" stroke-width="2"/>
+        </svg>
+        <span>BibliotecaTI</span>
+      </a>
+      <button class="menu-botao" id="menu-botao" type="button" aria-expanded="false" aria-controls="navegacao">
+        <svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        Menu
+      </button>
+      <nav class="navegacao" id="navegacao" aria-label="Principal">
+        <ul>
+          <li><a href="#/">Início</a></li>
+          <li><a href="#/catalogo">Catálogo</a></li>
+          <li><a href="#/favoritos">Favoritos <span class="contador" id="contador-favoritos">0</span></a></li>
+          <li><a href="#/admin">Curadoria local</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo" tabindex="-1">
+    <noscript>
+      <div class="container">
+        <p class="alerta alerta-erro">O BibliotecaTI precisa de JavaScript para funcionar. Ative o JavaScript no navegador e recarregue a página.</p>
+      </div>
+    </noscript>
+  </main>
+
+  <div id="anunciador" class="visualmente-oculto" role="status" aria-live="polite"></div>
+
+  <footer class="site-rodape">
+    <div class="container">
+      <p><strong>BibliotecaTI</strong> · Projeto acadêmico de Engenharia de Software, UNIVAG.</p>
+      <p>O aplicativo não hospeda nem distribui obras protegidas por direitos autorais: apenas indica fontes oficiais.</p>
+      <p>Favoritos e alterações da curadoria ficam salvos somente neste navegador e não são compartilhados entre dispositivos.</p>
+    </div>
+  </footer>
+
+  <script src="js/util.js"></script>
+  <script src="js/icones.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/dominio.js"></script>
+  <script src="js/validacao.js"></script>
+  <script src="js/busca.js"></script>
+  <script src="js/repositorio.js"></script>
+  <script src="js/verificacao.js"></script>
+  <script src="js/favoritos.js"></script>
+  <script src="js/componentes.js"></script>
+  <script src="js/roteador.js"></script>
+  <script src="js/paginas/inicio.js"></script>
+  <script src="js/paginas/area.js"></script>
+  <script src="js/paginas/catalogo.js"></script>
+  <script src="js/paginas/detalhe.js"></script>
+  <script src="js/paginas/favoritos.js"></script>
+  <script src="js/paginas/admin.js"></script>
+  <script src="data/catalogo.js"></script>
+  <script src="data/verificacao.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

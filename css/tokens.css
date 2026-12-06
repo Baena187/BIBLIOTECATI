@@ -1,0 +1,41 @@
+:root {
+  --cor-lavanda: #ccccff;
+  --cor-lilas: #a3a3cc;
+  --cor-indigo: #5c5c99;
+  --cor-noturno: #292966;
+
+  --cor-fundo: #f7f7fc;
+  --cor-superficie: #ffffff;
+  --cor-superficie-suave: #ececff;
+  --cor-borda: #d5d5ea;
+  --cor-texto: #1c1c33;
+  --cor-texto-suave: #4a4a6a;
+  --cor-texto-invertido: #ffffff;
+
+  --cor-sucesso: #1d6b3f;
+  --cor-sucesso-fundo: #e5f4eb;
+  --cor-aviso: #7a4b00;
+  --cor-aviso-fundo: #fff3d9;
+  --cor-erro: #a1262d;
+  --cor-erro-fundo: #fdeaea;
+
+  --fonte-base: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --tamanho-pequeno: 0.875rem;
+  --tamanho-h1: clamp(1.75rem, 1.2rem + 2.4vw, 2.5rem);
+  --tamanho-h2: clamp(1.35rem, 1.1rem + 1.1vw, 1.75rem);
+  --tamanho-h3: 1.125rem;
+
+  --espaco-1: 0.25rem;
+  --espaco-2: 0.5rem;
+  --espaco-3: 0.75rem;
+  --espaco-4: 1rem;
+  --espaco-5: 1.5rem;
+  --espaco-6: 2rem;
+  --espaco-7: 3rem;
+
+  --raio: 8px;
+  --raio-pequeno: 6px;
+  --largura-max: 72rem;
+  --alvo-toque: 2.75rem;
+  --sombra-card: 0 1px 2px rgba(41, 41, 102, 0.08);
+}

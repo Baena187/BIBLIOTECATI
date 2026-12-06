@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <title>Testes do BibliotecaTI</title>
+  <style>
+    body { font: 14px/1.4 system-ui, sans-serif; margin: 16px; }
+    li { list-style: none; padding: 2px 0; white-space: pre-wrap; }
+    li.aprovado { color: #1d6b3f; }
+    li.reprovado { color: #a1262d; font-weight: 700; }
+    #area-quadro { margin-top: 16px; }
+  </style>
+</head>
+<body>
+  <h1>Testes do BibliotecaTI</h1>
+  <p>Execute servindo o projeto por HTTP (por exemplo, <code>python tools/testar.py</code>). Esta página roda em um navegador e controla o aplicativo em um iframe.</p>
+  <ul id="saida"></ul>
+  <script type="application/json" id="resultado-json"></script>
+  <div id="area-quadro"></div>
+
+  <script src="../js/util.js"></script>
+  <script src="../js/storage.js"></script>
+  <script src="../js/dominio.js"></script>
+  <script src="../js/validacao.js"></script>
+  <script src="../js/busca.js"></script>
+  <script src="../js/repositorio.js"></script>
+  <script src="../js/verificacao.js"></script>
+  <script src="../js/favoritos.js"></script>
+  <script src="../data/catalogo.js"></script>
+  <script src="../data/verificacao.js"></script>
+  <script src="harness.js"></script>
+  <script src="logica.test.js"></script>
+  <script src="interface.test.js"></script>
+  <script>T.executar();</script>
+</body>
+</html>

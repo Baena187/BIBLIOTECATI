@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <title>Moldura de viewport móvel</title>
+  <style>
+    body { margin: 0; background: #fff; }
+    iframe { display: block; border: 0; }
+  </style>
+</head>
+<body>
+  <iframe id="app" title="Aplicativo em viewport reduzido"></iframe>
+  <script>
+    const params = new URLSearchParams(location.search);
+    const quadro = document.getElementById('app');
+    quadro.width = params.get('w') || '390';
+    quadro.height = params.get('h') || '900';
+    quadro.src = params.get('url') || '../index.html';
+  </script>
+</body>
+</html>
